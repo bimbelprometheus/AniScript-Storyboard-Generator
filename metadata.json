@@ -1,0 +1,6 @@
+{
+  "name": "Animation Storyboard Studio",
+  "description": "Astro SSR & Cloudflare AI Animation Storyboard Generator with scene breakdown, camera direction, and visual prompts powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
